@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shri-construction-site.netlify.app/sitemap.xml
+Sitemap: https://shri-construction-site-imzg.netlify.app/sitemap.xml
